@@ -95,6 +95,7 @@ func init() {
 			},
 		},
 		Commands: []*cli.Command{
+			&authCommand,
 			{
 				Name:     "usage",
 				Category: "API RESOURCE",

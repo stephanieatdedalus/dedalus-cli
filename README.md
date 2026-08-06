@@ -80,6 +80,28 @@ dedalus machines create \
 
 For details about specific commands, use the `--help` flag.
 
+### Browser login
+
+Authenticate without copying an API key from the dashboard:
+
+```sh
+dedalus auth login
+```
+
+The command displays a one-time code, waits for Enter, and opens the Dedalus authorization page in
+a small Google Chrome window. After approval, it stores the access and refresh tokens in the
+operating system's user configuration directory with permissions limited to the current user.
+
+Check or remove the stored login with:
+
+```sh
+dedalus auth status
+dedalus auth logout
+```
+
+Set `DEDALUS_AUTH_ISSUER` to use a non-production authorization server. Set `DEDALUS_AUTH_FILE` to
+override the credentials file while testing.
+
 ### Environment variables
 
 | Environment variable | Description                                   | Required | Default value |
